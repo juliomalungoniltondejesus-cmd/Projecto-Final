@@ -1,0 +1,8 @@
+{
+  "name": "AeroMock API",
+  "description": "API e Dashboard simulador de voos entrando e saindo de Angola, com reservas e documentação para desenvolvedores.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
